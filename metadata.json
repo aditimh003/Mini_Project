@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Hazard Intelligence & Risk Assessment",
+  "description": "AI-driven environmental, geospatial, meteorological, and historical multi-hazard monitoring and risk assessment prototype for Flood, Landslide, Cyclone, and Earthquake intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

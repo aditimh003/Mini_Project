@@ -1,0 +1,60 @@
+import type { MonitoredLocation } from '../types/hazard';
+
+export const PRESET_LOCATIONS: MonitoredLocation[] = [
+  {
+    id: 'bengaluru',
+    name: 'Bengaluru',
+    state: 'Karnataka',
+    latitude: 12.9716,
+    longitude: 77.5946,
+    zoneNote: 'Deccan Plateau urban basin · Pluvial drainage & monsoon monitoring',
+  },
+  {
+    id: 'guwahati',
+    name: 'Guwahati',
+    state: 'Assam',
+    latitude: 26.1445,
+    longitude: 91.7362,
+    zoneNote: 'Brahmaputra floodplain & Himalayan foothills · Seismic Zone V',
+  },
+  {
+    id: 'chennai',
+    name: 'Chennai',
+    state: 'Tamil Nadu',
+    latitude: 13.0827,
+    longitude: 80.2707,
+    zoneNote: 'Coromandel coastal plain · Bay of Bengal cyclonic & northeast monsoon belt',
+  },
+  {
+    id: 'new-delhi',
+    name: 'New Delhi',
+    state: 'Delhi NCR',
+    latitude: 28.6139,
+    longitude: 77.209,
+    zoneNote: 'Yamuna alluvial plain · Seismic Zone IV & extreme convective weather',
+  },
+  {
+    id: 'shimla',
+    name: 'Shimla',
+    state: 'Himachal Pradesh',
+    latitude: 31.1048,
+    longitude: 77.1734,
+    zoneNote: 'Lesser Himalayas · High-relief terrain & rainfall-triggered slope instability',
+  },
+  {
+    id: 'mumbai',
+    name: 'Mumbai',
+    state: 'Maharashtra',
+    latitude: 19.076,
+    longitude: 72.8777,
+    zoneNote: 'Konkan coastal basin · Arabian Sea monsoon surges & urban runoff',
+  },
+  {
+    id: 'kochi',
+    name: 'Kochi',
+    state: 'Kerala',
+    latitude: 9.9312,
+    longitude: 76.2673,
+    zoneNote: 'Malabar coast & Western Ghats foothills · Southwest monsoon & Periyar basin',
+  },
+];
